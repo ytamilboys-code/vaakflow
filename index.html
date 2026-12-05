@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10231f"><title>VaakFlow — Voice-led field ledger</title><link rel="stylesheet" href="style.css">
+</head><body>
+<header><div class="brand"><span class="mark">வ</span><div><b>VaakFlow</b><small>FIELD LEDGER · PROTOTYPE</small></div></div><span class="local"><i></i> LOCAL DEMO</span></header>
+<main>
+<section class="intro"><p class="eyebrow">VOICE → REVIEW → CONFIRM</p><h1>Workflows that<br><em>listen first.</em></h1><p class="sub">A Tamil + English voice workflow for micro-business field teams. Say a sale or a visit, review what was understood, then confirm before it is saved.</p></section>
+<section class="card voice"><div class="cardtop"><div><h2>New entry</h2><p>Speak or type in Tamil / English</p></div><span class="step">01 / 03</span></div>
+<div class="microw"><button id="mic" class="mic" aria-label="Start voice input"><span>🎙</span></button><div><b id="mic-title">Tap to speak</b><small id="mic-hint">Speech recognition depends on your browser and language support.</small></div><select id="lang" aria-label="Speech language"><option value="ta-IN">தமிழ்</option><option value="en-IN">English (India)</option></select></div>
+<label for="utterance">What did you say?</label><textarea id="utterance" rows="3" placeholder="Try: விற்பனை 250 ரூபாய்&#10;Or: add sale 250 rupees&#10;Or: visit Lakshmi store tomorrow"></textarea>
+<div class="examples"><button data-text="add sale 250 rupees">+ Sale ₹250</button><button data-text="visit Lakshmi store tomorrow">+ Field visit</button><button data-text="விற்பனை 250 ரூபாய்">+ தமிழ் விற்பனை</button></div>
+<button id="review" class="primary">Review this entry <span>→</span></button><p class="privacy">Audio and entries stay in this browser. No cloud service is connected.</p></section>
+<section id="review-card" class="card review hidden"><div class="cardtop"><div><p class="eyebrow">02 / 03 · CHECK BEFORE SAVING</p><h2>Is this right?</h2></div><span class="badge">DRAFT</span></div><div id="parsed"></div><div class="actions"><button id="edit" class="secondary">Edit input</button><button id="confirm" class="primary">Confirm & save <span>✓</span></button></div><p class="privacy">Nothing is written until you confirm.</p></section>
+<section class="ledger"><div class="ledgerhead"><div><p class="eyebrow">03 / 03 · LOCAL RECORD</p><h2>Recent entries <span id="count">0</span></h2></div><button id="clear" class="textbtn">Clear demo data</button></div><div id="entries"></div><div id="empty" class="empty">No saved entries yet.<br><span>Try an example above, review it, then confirm.</span></div></section>
+<section class="note"><b>Prototype boundary</b><p>This is a local, deterministic prototype. It does not call Gemini, Gemini Enterprise, Google Cloud, or a business system. Speech recognition is provided by the browser when available. It is not production-ready.</p></section>
+<footer>VaakFlow · Team BOSS AI · PS02 Voice-Driven Agentic Workflow Automation</footer>
+</main><script src="app.js"></script></body></html>
