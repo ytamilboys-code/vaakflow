@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VaakFlow — Vernacular Voice Agentic Workflows | #BuildWithGemini</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">V</span><div><strong data-i18n="brand">VaakFlow</strong><small data-i18n="tagline">Voice-driven agentic workflows · Tamil + English</small></div></div>
+  <div class="top-actions">
+    <button id="langBtn" class="ghost" type="button">தமிழ் / English</button>
+    <a class="ghost" href="https://github.com/ytamilboys-code/vaakflow" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</header>
+<main>
+<section class="hero">
+  <div class="copy">
+    <p class="kicker">#BuildWithGemini · Google Cloud Credits Hackathon</p>
+    <h1 data-i18n="heroTitle">Speak a task. VaakFlow builds the workflow.</h1>
+    <p class="lead" data-i18n="heroLead">A vernacular voice-driven multi-step agentic workflow automation platform. Describe a business task in Tamil or English and Gemini designs the trigger, decisions, actions and escalation flow.</p>
+    <div class="chips"><span data-i18n="chip1">Tamil voice input</span><span data-i18n="chip2">Gemini agents</span><span data-i18n="chip3">Multi-step flows</span></div>
+  </div>
+  <div class="card demo-card">
+    <label for="apiKey" data-i18n="keyLabel">Gemini API key (browser session only)</label>
+    <input id="apiKey" type="password" placeholder="AIza..." autocomplete="off">
+    <label for="goal" data-i18n="goalLabel">Describe the workflow you need</label>
+    <textarea id="goal" rows="4" placeholder="ஒரு வாடிக்கையாளர் குரல் அழைப்பில் புகார் கூறினால், அதை வகைப்படுத்து, ticket உருவாக்கு, மேலாளருக்கு தமிழில் அறிவி.">ஒரு வாடிக்கையாளர் குரல் அழைப்பில் புகார் கூறினால், அதை வகைப்படுத்து, ticket உருவாக்கு, மேலாளருக்கு தமிழில் அறிவி.</textarea>
+    <div class="row">
+      <button id="voiceBtn" class="ghost" type="button" data-i18n="voice">🎙 Speak</button>
+      <button id="generateBtn" type="button" data-i18n="generate">Build workflow</button>
+    </div>
+    <p id="status" class="status" role="status"></p>
+  </div>
+</section>
+<section class="result-wrap">
+  <div class="card result-card">
+    <div class="result-head"><h2 data-i18n="resultTitle">Generated agentic workflow</h2><span id="langBadge" class="badge">TA</span></div>
+    <div id="result" class="result" data-i18n="resultEmpty">Your generated workflow will appear here.</div>
+  </div>
+</section>
+<section class="features">
+  <div class="feature"><h3 data-i18n="f1t">Voice first</h3><p data-i18n="f1">Browser speech recognition captures Tamil or English instructions hands-free.</p></div>
+  <div class="feature"><h3 data-i18n="f2t">Agentic steps</h3><p data-i18n="f2">Gemini produces trigger, classification, decision, action and escalation steps as a structured flow.</p></div>
+  <div class="feature"><h3 data-i18n="f3t">No login barrier</h3><p data-i18n="f3">Reviewers open the public URL and test the workflow instantly.</p></div>
+</section>
+</main>
+<footer>Built for #BuildWithGemini · Hack2skill · Google Cloud Credits · Team BOSS AI</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -30,3 +30,7 @@ This prototype does **not** connect to Gemini, Gemini Enterprise, Google Cloud, 
 - `SUBMISSION.md`: concise brief and build journey.
 - `DEMO_SCRIPT.md`: 90-second demo script (manual capture required).
 - `artifacts/vaakflow-deck.pdf`: short project deck.
+
+## Gemini-connected live prototype
+
+A live Gemini API-connected variant is available at https://ytamilboys-code.github.io/vaakflow/gemini/ . It uses a reviewer-supplied Gemini API key held only in browser sessionStorage. Source: `gemini/index.html`, `gemini/app.js`, `gemini/styles.css`.
