@@ -34,3 +34,9 @@ This prototype does **not** connect to Gemini, Gemini Enterprise, Google Cloud, 
 ## Gemini-connected live prototype
 
 A live Gemini API-connected variant is available at https://ytamilboys-code.github.io/vaakflow/gemini/ . It uses a reviewer-supplied Gemini API key held only in browser sessionStorage. Source: `gemini/index.html`, `gemini/app.js`, `gemini/styles.css`.
+
+## Demo video
+
+https://raw.githubusercontent.com/ytamilboys-code/vaakflow/master/demo.mp4
+
+90-second narrated VaakFlow walkthrough. Local copy: `/storage/emulated/0/Download/Hack2skill_Demo.mp4`. Prototype deck: `/storage/emulated/0/Download/Hack2skill_Prototype_Deck.pdf`.
